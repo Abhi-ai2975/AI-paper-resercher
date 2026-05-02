@@ -90,3 +90,6 @@ ai_paper_researcher/
   seen.py           Seen-paper persistence
   summarizer.py     OpenAI and local summary logic
 ```
+
+## 📜 License
+This project is licensed under the MIT License - see the LICENSE file for details.
