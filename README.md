@@ -11,6 +11,11 @@ Summaries work in two modes:
 - OpenAI mode when `OPENAI_API_KEY` is set.
 - Local fallback mode when no API key is available.
 
+# 1 Clone this repository
+```bash
+https://github.com/Abhi-ai2975/AI-paper-resercher.git
+```
+
 ## Quick Start
 
 ```bash
